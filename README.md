@@ -19,12 +19,16 @@ I enjoy building responsive and user-friendly web interfaces using modern web te
 ## 📌 Projects
 
 ### 🔹 Personal Portfolio Website
-- Responsive portfolio website to showcase my skills and projects  
+- Responsive personal portfolio website to showcase my skills and projects  
 - Built using HTML, CSS, and JavaScript  
 
 ### 🔹 Online Food Ordering Website (Front-End)
-- User interface for browsing food items and placing orders  
+- Front-end user interface for browsing food items and placing orders  
 - Built using HTML, CSS, and JavaScript  
+
+### 🔹 IoT Cyber Attack Detection (Academic Project)
+- MCA academic project focused on detecting cyber attacks in IoT networks  
+- Gained exposure to IoT concepts, cybersecurity basics, and project documentation  
 
 ---
 
