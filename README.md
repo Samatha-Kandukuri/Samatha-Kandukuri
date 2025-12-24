@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Samatha Kandukuri 👋
 
-<!--
-**Samatha-Kandukuri/Samatha-Kandukuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End Developer (Fresher)
 
-Here are some ideas to get you started:
+I am a motivated MCA graduate with a strong interest in Front-End Development.  
+I enjoy building responsive and user-friendly web interfaces using modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 Skills
+- HTML5  
+- CSS3  
+- JavaScript  
+- Responsive Web Design  
+- Basic Git & GitHub  
+
+---
+
+## 📌 Projects
+
+### 🔹 Personal Portfolio Website
+- Responsive portfolio website to showcase my skills and projects  
+- Built using HTML, CSS, and JavaScript  
+
+### 🔹 Online Food Ordering Website (Front-End)
+- User interface for browsing food items and placing orders  
+- Built using HTML, CSS, and JavaScript  
+
+---
+
+## 🎓 Education
+- **MCA** – Vaageswari College of Engineering  
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/Samatha-kandukuri 
+- Email: kandukurisamathasam@gmail.com
+
